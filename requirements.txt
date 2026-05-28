@@ -1,0 +1,12 @@
+ipykernel
+pydantic
+langchain
+langgraph
+langchain-core
+langchain-community
+nbconvert 
+nbformat
+python-dotenv
+langchain-groq
+arxiv
+wikipedia
